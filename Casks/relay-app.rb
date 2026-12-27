@@ -1,6 +1,6 @@
 cask "relay-app" do
-  version "0.1.0"
-  sha256 "c725151918489f460775bd7cce831ad1984bc791c934fe4fe2cd38978ce294aa"
+  version "0.2.0"
+  sha256 "31f026878f7373cd1b6734e62bcdcea39ced2d4f717e821e0c8cec7fa8ae5de9"
 
   url "https://github.com/Tamrakar182/Relay/releases/download/v#{version}/relay-#{version}-mac-arm64.dmg"
   name "Relay"
@@ -12,12 +12,16 @@ cask "relay-app" do
 
   app "Relay.app"
 
-  uninstall quit: "com.tamrakar.relay.app"
+  uninstall quit: "np.com.manjultamrakar.relay.app"
 
-  zap launchctl: "com.tamrakar.relay.app",
+  zap launchctl: [
+        "com.tamrakar.relay.app",
+        "np.com.manjultamrakar.relay.app",
+      ],
       trash:     [
         "~/.relay-app",
         "~/Library/LaunchAgents/com.tamrakar.relay.app.plist",
+        "~/Library/LaunchAgents/np.com.manjultamrakar.relay.app.plist",
       ]
 
   caveats <<~EOS
