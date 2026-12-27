@@ -1,8 +1,8 @@
 class RelayCli < Formula
   desc "Sends files, text and the clipboard straight between your own devices"
   homepage "https://github.com/Tamrakar182/Relay"
-  url "https://github.com/Tamrakar182/Relay/releases/download/v0.2.0/relay-cli-0.2.0-mac-arm64.zip"
-  sha256 "7c1ec2c54b05afe93f704e49a8f6ac3b0b4e766967ff5248cd861efb8d8befc8"
+  url "https://github.com/Tamrakar182/Relay/releases/download/v0.3.0/relay-cli-0.3.0-mac-arm64.zip"
+  sha256 "70e6b318c8a87ee8abb176269ac9c1727a46deb22690a801d85d81f8c0bead67"
   license "Apache-2.0"
 
   depends_on arch: :arm64
