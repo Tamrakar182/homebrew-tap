@@ -1,8 +1,8 @@
 class PeepholeMcp < Formula
   desc "Lets coding agents read the network traffic and databases of mobile apps"
   homepage "https://github.com/Tamrakar182/PeepHole"
-  url "https://github.com/Tamrakar182/PeepHole/releases/download/v0.3.0/peephole-mcp-0.3.0.zip"
-  sha256 "a9bbe70d46d8981e11775d795c2bed3a1d3fa5c51b351e6df898feeb36bcf63d"
+  url "https://github.com/Tamrakar182/PeepHole/releases/download/v0.3.1/peephole-mcp-0.3.1.zip"
+  sha256 "bfd843f170df4be42ef40b109e9ac3c4ecaa7caa22e04fdc05cdf846fab00f9c"
   license "MIT"
 
   depends_on "openjdk@21"
