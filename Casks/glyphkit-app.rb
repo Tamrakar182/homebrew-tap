@@ -1,3 +1,4 @@
+cask "glyphkit-app" do
   version "0.2.0"
   sha256 "a4830f7ea58b95b8e46744dedbc4ed7e105f45b6ceb050b8ccb6d4454f938ef4"
 
