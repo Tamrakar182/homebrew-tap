@@ -1,6 +1,6 @@
 cask "glyphkit-app" do
-  version "0.2.0"
-  sha256 "a4830f7ea58b95b8e46744dedbc4ed7e105f45b6ceb050b8ccb6d4454f938ef4"
+  version "0.2.1"
+  sha256 "24a26cf4b9e10ecaa5a050e395988dfd1abb451b7e51fb83189ecf101814d625"
 
   url "https://github.com/Tamrakar182/GlyphKit/releases/download/v#{version}/glyphkit-#{version}-mac-arm64.dmg"
   name "GlyphKit"
