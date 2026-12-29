@@ -1,8 +1,8 @@
 class Glyphkit < Formula
   desc "Shows what your development tools are doing on a Nothing Phone's lights"
   homepage "https://github.com/Tamrakar182/GlyphKit"
-  url "https://github.com/Tamrakar182/GlyphKit/releases/download/v0.2.0/glyphkit-0.2.0.tar.gz"
-  sha256 "29944b1a9af1cbde843a5335992713f39112185be7c0104f0694bd4c7bcb6e36"
+  url "https://github.com/Tamrakar182/GlyphKit/releases/download/v0.2.1/glyphkit-0.2.1.tar.gz"
+  sha256 "86dfa28a87de3c7c3e493160d14ea696beb9343288184a8966bec1e72a158dbe"
   license "MIT"
 
   depends_on "openjdk@21"
