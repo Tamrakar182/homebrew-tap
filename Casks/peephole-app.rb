@@ -1,6 +1,6 @@
 cask "peephole-app" do
-  version "0.5.0"
-  sha256 "3b798d1f207e5937c2cbe27ee4e582b98ec0a330b6d875022ac759d0a2f4c144"
+  version "0.6.0"
+  sha256 "4a3f1d92b99577beef816eb9cc90eab26970a986cfcb59b54131e16ef4634352"
 
   url "https://github.com/Tamrakar182/PeepHole/releases/download/v#{version}/peephole-#{version}-mac-arm64.dmg"
   name "Peephole"
