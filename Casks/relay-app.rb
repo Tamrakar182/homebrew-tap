@@ -1,6 +1,6 @@
 cask "relay-app" do
-  version "0.3.0"
-  sha256 "37e27f02555b5333204d2e36273ab934afee3d599888e39ec6d07cf4b7653d06"
+  version "0.4.0"
+  sha256 "43bedb488089320ebbd84ee68980fe2b6ed65e4e23dd9a9296c3198357a1e6b4"
 
   url "https://github.com/Tamrakar182/Relay/releases/download/v#{version}/relay-#{version}-mac-arm64.dmg"
   name "Relay"
