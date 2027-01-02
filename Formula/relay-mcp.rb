@@ -1,8 +1,8 @@
 class RelayMcp < Formula
   desc "MCP server that lets an AI assistant send things to your devices"
   homepage "https://github.com/Tamrakar182/Relay"
-  url "https://github.com/Tamrakar182/Relay/releases/download/v0.5.1/relay-mcp-0.5.1-mac-arm64.zip"
-  sha256 "9b5c6c4c66e770a055798a5d41cbe0589018e3b2028feb04d1d7ae42fa1872e5"
+  url "https://github.com/Tamrakar182/Relay/releases/download/v0.5.2/relay-mcp-0.5.2-mac-arm64.zip"
+  sha256 "50763ecb1aa3529bfa1a101e54fb1eb56b34a29000a25ab8cd0c75ea06cc6cd0"
   license "Apache-2.0"
 
   depends_on arch: :arm64
